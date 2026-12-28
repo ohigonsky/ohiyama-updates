@@ -1,1 +1,15 @@
-{"version":"0.3.0","platforms":{}}
+{
+  "version": "0.3.2",
+  "notes": "\u0412 \u043d\u0430\u0441\u0442\u0440\u043e\u0439\u043a\u0430\u0445 \u043f\u043e\u044f\u0432\u0438\u043b\u0430\u0441\u044c \u043a\u043d\u043e\u043f\u043a\u0430 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0438 \u043e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0439. \u0410\u043d\u0438\u043c\u0435, \u043c\u0430\u043d\u0433\u0430 \u0438 \u0440\u0430\u043d\u043e\u0431\u044d \u043f\u0435\u0440\u0435\u043a\u043b\u044e\u0447\u0430\u044e\u0442\u0441\u044f \u0432 \u0448\u0430\u043f\u043a\u0435. \u0412 \u043f\u0440\u043e\u0444\u0438\u043b\u0435 \u0441\u043e\u0431\u0440\u0430\u043d\u0430 \u043e\u0431\u0449\u0430\u044f \u0441\u0442\u0430\u0442\u0438\u0441\u0442\u0438\u043a\u0430. \u0418\u0441\u043f\u0440\u0430\u0432\u0438\u043b\u0438 \u043f\u043e\u0438\u0441\u043a \u0438 \u0444\u0438\u043b\u044c\u0442\u0440\u044b, \u043e\u0431\u043d\u043e\u0432\u0438\u043b\u0438 \u0438\u043a\u043e\u043d\u043a\u0438 \u0438 \u0443\u043f\u0440\u043e\u0441\u0442\u0438\u043b\u0438 \u043d\u0430\u0432\u0438\u0433\u0430\u0446\u0438\u044e \u043f\u043e \u043f\u043e\u0434\u0431\u043e\u0440\u043a\u0430\u043c.",
+  "pub_date": "2026-12-29T03:13:12+05:00",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://raw.githubusercontent.com/ohigonsky/ohiyama-updates/main/0.3.2/ohiyama.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ25RWVludXhDR0xUN3FkT1lNbVNOQm82TTduZlhNL3M2WVVPNXhOSFpQK0NZbTRaeXNtd2tBTjBHQWo4WC9zQThKelpCOFZuSGppN0tUM0o0Vkluall4WSs5bjdST3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDk2NTEwCWZpbGU6b2hpeWFtYS5hcHAudGFyLmd6CXZlcnNpb246MC4zLjIKbVcxcnhEZ3htZmp1WExxYWYrdHBYMEJhN0s2aW0wbDFteWlBck9WTTdmcmFHTmdXcHI5bTBkTjkzSHpVcjVqVnA4cjBOZ3d5azdDWXdBeXp1UXFwQkE9PQo="
+    },
+    "windows-x86_64": {
+      "url": "https://raw.githubusercontent.com/ohigonsky/ohiyama-updates/main/0.3.2/ohiyama-windows-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ25RWVludXhDR1BUWWRyaVBzaVdSM3B5L2k2UDI5M0FaYzdUbGRGY3pLUHNxRmgrYThvTnhMdjJrOEdxUGZnY3ZSd2NHc3lDWjczSWpMaWlPNTVGQ1dLM2tldy9wdHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDk2NTEwCWZpbGU6b2hpeWFtYS13aW5kb3dzLXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy4yCkQxTUlJOFA1WjR6eE04ODQwN1RobFQwMDVHMW1KVHF2YzUrMVgrVG5lUTFZMy9kbXB2YWZERksvV1FGV1h5bGxMcWRmaEZtdCtYcXhRU0lDNmFuRER3PT0K"
+    }
+  }
+}
