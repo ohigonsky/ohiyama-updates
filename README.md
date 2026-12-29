@@ -2,7 +2,7 @@
 
 <p align="center"><strong>ohiyama 0.3.3</strong>　·　29 декабря 2026</p>
 <p align="center">
-<a href="https://raw.githubusercontent.com/ohigonsky/ohiyama-updates/main/0.3.3/ohiyama-windows-setup.exe"><img width="44%" src="assets/windows.svg" alt="Скачать для Windows (x64  ·  EXE)"></a>
+<a href="https://raw.githubusercontent.com/ohigonsky/ohiyama-updates/main/0.3.3/ohiyama-setup.exe"><img width="44%" src="assets/windows.svg" alt="Скачать для Windows (x64  ·  EXE)"></a>
 <a href="https://raw.githubusercontent.com/ohigonsky/ohiyama-updates/main/0.3.3/ohiyama.dmg"><img width="44%" src="assets/mac.svg" alt="Скачать для macOS (Apple Silicon  ·  DMG)"></a>
 </p>
 
@@ -10,7 +10,7 @@
 
 ## Установка
 
-**Windows x64** · Запусти [мастер установки](https://raw.githubusercontent.com/ohigonsky/ohiyama-updates/main/0.3.3/ohiyama-windows-setup.exe) и следуй подсказкам. Для работы нужен WebView2.
+**Windows x64** · Запусти [мастер установки](https://raw.githubusercontent.com/ohigonsky/ohiyama-updates/main/0.3.3/ohiyama-setup.exe) и следуй подсказкам. Для работы нужен WebView2.
 
 **macOS 12+ · Apple Silicon** · Открой [образ диска](https://raw.githubusercontent.com/ohigonsky/ohiyama-updates/main/0.3.3/ohiyama.dmg) и перетащи ohiyama в «Программы».
 
