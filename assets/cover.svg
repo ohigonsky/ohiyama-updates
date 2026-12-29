@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400">
+<defs><radialGradient id="halo" cx=".84" cy=".72" r=".61"><stop stop-color="#fc316d"/><stop offset=".45" stop-color="#79052e"/><stop offset="1" stop-color="#141215"/></radialGradient></defs>
+<rect width="1280" height="400" rx="38" fill="url(#halo)"/>
+<g fill="none" stroke="#ffdceb" opacity=".22" stroke-width="2"><path d="M624 400 Q1024 -245 1280 125M698 400 Q1080 -110 1280 181M790 400 Q1090 0 1280 240"/></g>
+<g transform="translate(80 126) scale(0.08)"><path d="M6872 331C6872 148.194 7020.19 0 7203 0H7709C7891.81 0 8040 148.194 8040 331V669C8040 851.806 7891.81 1000 7709 1000V792C7777.48 792 7832 736.483 7832 668V604H7080V1000H6872V331ZM7832 332C7832 263.517 7776.48 208 7708 208H7204C7135.52 208 7080 263.517 7080 332V396H7832V332Z" fill-rule="evenodd" clip-rule="evenodd" fill="#ffffff"/><path d="M5576 1000H5784V208H6056V1000H6264V208H6412C6480.48 208 6536 263.517 6536 332V1000H6744V331C6744 148.194 6595.81 0 6413 0H5576V1000Z" fill="#ffffff"/><path d="M4280 331C4280 148.194 4428.19 0 4611 0H5448V1000H5240V604H4488V1000H4280V331ZM4612 208C4543.52 208 4488 263.517 4488 332V396H5240V208H4612Z" fill-rule="evenodd" clip-rule="evenodd" fill="#ffffff"/><path d="M4152 669C4152 851.806 4003.81 1000 3821 1000H2984V792H3820C3888.48 792 3944 736.483 3944 668V604H3315C3132.19 604 2984 455.806 2984 273V1.73238e-05L3192 2.64158e-05V272C3192 340.483 3247.52 396 3316 396L3944 396V0H4152V669Z" fill="#ffffff"/><path d="M2648 0H2856V1000H2648V0Z" fill="#ffffff"/><path d="M1352 0H1560V396L2312 396V0H2520V1000H2312V604H1560V1000H1352V0Z" fill="#ffffff"/><path d="M331 0C148.194 0 0 148.194 0 331V669C0 851.806 148.194 1000 331 1000H893C1075.81 1000 1224 851.806 1224 669V331C1224 148.194 1075.81 0 893 0H331ZM332 208C263.517 208 208 263.517 208 332V668C208 736.483 263.517 792 332 792H892C960.483 792 1016 736.483 1016 668V332C1016 263.517 960.483 208 892 208H332Z" fill-rule="evenodd" clip-rule="evenodd" fill="#ffffff"/></g><svg xmlns="http://www.w3.org/2000/svg" x="832" y="18" width="364" height="364" viewBox="0 0 1024 1024">
+<defs>
+<radialGradient id="milk" cx=".52" cy=".35" r=".75"><stop stop-color="#fff"/><stop offset=".76" stop-color="#f8f6f4"/><stop offset="1" stop-color="#d5d0cf"/></radialGradient>
+<radialGradient id="skin" cx=".65" cy=".2" r=".85"><stop stop-color="#fff7f2"/><stop offset=".64" stop-color="#ffd6d7"/><stop offset="1" stop-color="#ea919c"/></radialGradient>
+<linearGradient id="petal" x2=".4" y2="1"><stop stop-color="#ffb5bc"/><stop offset="1" stop-color="#f1436b"/></linearGradient>
+<radialGradient id="blush"><stop stop-color="#ff647f" stop-opacity=".7"/><stop offset="1" stop-color="#ff8b93" stop-opacity="0"/></radialGradient>
+<filter id="soft" x="-60%" y="-70%" width="220%" height="250%"><feGaussianBlur stdDeviation="17"/></filter>
+<g id="gills" fill="url(#petal)">
+<ellipse cx="437" cy="122" rx="43" ry="97" transform="rotate(-44 437 122)"/>
+<ellipse cx="401" cy="222" rx="96" ry="43" transform="rotate(10 401 222)"/>
+<ellipse cx="425" cy="310" rx="78" ry="37" transform="rotate(-24 425 310)"/>
+</g>
+</defs>
+<ellipse cx="512" cy="930" rx="382" ry="42" filter="url(#soft)" opacity=".22"/>
+<rect x="64" y="169" width="896" height="736" rx="142" fill="url(#milk)" stroke="#d6d1d1" stroke-width="8"/>
+<path d="M491 513Q501 311 640 311T789 513" fill="url(#skin)"/>
+<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#gills"/><use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#gills" transform="translate(1280) scale(-1 1)"/>
+<ellipse cx="640" cy="367" rx="138" ry="28" fill="#b23b57" opacity=".32" filter="url(#soft)"/>
+<path d="M446 247C446 136 536 49 640 49S834 136 834 247Q834 365 640 365T446 247" fill="url(#skin)"/>
+<g fill="url(#blush)"><ellipse cx="515" cy="275" rx="52" ry="46"/><ellipse cx="765" cy="275" rx="52" ry="46"/></g>
+<g fill="#382834"><ellipse cx="563" cy="229" rx="17" ry="21"/><ellipse cx="717" cy="229" rx="17" ry="21"/></g>
+<path d="M611 262q29 27 58 0" fill="none" stroke="#382834" stroke-width="11" stroke-linecap="round"/>
+<path d="M50 458Q50 316 192 316H346C441 316 424 438 522 438H829Q974 438 974 583V798Q974 941 831 941H193Q50 941 50 798Z" fill="url(#milk)" stroke="#d9d4d4" stroke-width="8"/>
+<ellipse cx="645" cy="482" rx="145" ry="37" filter="url(#soft)" fill="#ffb4bc" opacity=".24"/>
+<g transform="translate(399 564) scale(7)" fill="url(#petal)"><path d="M2.12612e-07 15.744L0 10.88H10.496L15.36 15.744H2.12612e-07Z"/><path d="M32 16.256V21.12H21.504L16.64 16.256H32Z"/><path d="M16.256 2.70615e-07L21.12 0V10.496L16.256 15.36V2.70615e-07Z"/><path d="M15.744 32H10.88L10.88 21.504L15.744 16.64V32Z"/><path d="M4.86731 4.50527L8.30668 1.06591L15.7285 8.4877V15.3664L4.86731 4.50527Z"/><path d="M27.1327 27.4947L23.6933 30.9341L16.2715 23.5123L16.2715 16.6336L27.1327 27.4947Z"/><path d="M27.4947 4.86731L30.9341 8.30668L23.5123 15.7285H16.6336L27.4947 4.86731Z"/><path d="M4.50527 27.1327L1.06591 23.6933L8.4877 16.2715H15.3664L4.50527 27.1327Z"/></g>
+</svg>
+<text x="82" y="275" font-family="Arial,sans-serif" fill="#ffccd9" font-size="35" letter-spacing="1">Аниме　 /　 Манга　 /　 Ранобэ</text></svg>
